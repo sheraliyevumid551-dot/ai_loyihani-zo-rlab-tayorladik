@@ -152,3 +152,5 @@ const styles = {
 	metricNum: { fontSize:18, fontWeight:800 },
 	metricLabel: { fontSize:12, color:'#6b7280' },
 };
+
+//salom jinnivoy
